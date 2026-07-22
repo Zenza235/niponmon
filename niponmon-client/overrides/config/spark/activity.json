@@ -5,6 +5,32 @@
       "name": "zeenza",
       "uniqueId": "282e3d1c-7f48-4439-b99d-4bdbc22078ab"
     },
+    "time": 1783392271599,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/jS60oGzUoB"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "zeenza",
+      "uniqueId": "282e3d1c-7f48-4439-b99d-4bdbc22078ab"
+    },
+    "time": 1783392262369,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/UV0yeqcmf2"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "zeenza",
+      "uniqueId": "282e3d1c-7f48-4439-b99d-4bdbc22078ab"
+    },
     "time": 1782079105227,
     "type": "Profiler (live)",
     "data": {

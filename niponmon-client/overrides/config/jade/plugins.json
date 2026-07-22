@@ -56,9 +56,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -79,9 +76,6 @@
   "cobblemonraiddens": {
     "raid_crystal": true
   },
-  "jadeaddons.lootr": {
-    "info": true
-  },
   "cobblemonintegrations": {
     "healer": true,
     "campfire_pot": true,
@@ -91,9 +85,6 @@
   },
   "immersiveengineering": {
     "multiblock_icon": true
-  },
-  "supplementaries": {
-    "hat_stand": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -107,6 +98,18 @@
     "mod_name": true
   },
   "balm": {
+    "jade": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "jadeaddons.lootr": {
+    "info": true
+  },
+  "supplementaries": {
+    "hat_stand": true
+  },
+  "mega_showdown": {
     "jade": true
   }
 }

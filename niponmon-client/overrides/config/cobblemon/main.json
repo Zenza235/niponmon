@@ -1,5 +1,5 @@
 {
-  "lastSavedVersion": "1.7.2",
+  "lastSavedVersion": "1.7.3",
   "maxPokemonLevel": 100,
   "maxPokemonFriendship": 255,
   "announceDropItems": true,
@@ -56,7 +56,7 @@
   "baseApricornTreeGenerationChance": 0.1,
   "displayEntityLevelLabel": true,
   "displayEntityNameLabel": true,
-  "displayNameForUnknownPokemon": false,
+  "displayNameForUnknownPokemon": true,
   "displayEntityLabelsWhenCrouchingOnly": false,
   "shinyRate": 8192.0,
   "shinyNoticeParticlesDistance": 24.0,

@@ -1,3 +1,5 @@
 {
-  "signingModes": {}
+  "signingModes": {
+    "mmc.zbrachinara.org:4000": "NEVER"
+  }
 }
