@@ -13,7 +13,7 @@ glintSpeed:0.5
 glintStrength:0.75
 prioritizeChunkUpdates:0
 fullscreen:false
-gamma:0.5
+gamma:1.0
 graphicsMode:1
 guiScale:0
 maxFps:120
@@ -48,8 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","vanillabackport:freshly_animated","file/AllTheMons [R3.5.1].zip","mod/cobblemon:resourcepacks/regionbiasforms","mod/mega_showdown:resourcepacks/regionbiasmsd","file/RCT Trainers+ [1.6] v2.1.zip","mod/knowlogy:resourcepacks/1.0.0_minecraft","mod/knowlogy:resourcepacks/1.21.0_tricky_trials","mod/cobblemon_knowlogy:resourcepacks/cobblemon","mod/cobblemon_knowlogy:resourcepacks/cobblemon_1.7","mod/cobblemon_knowlogy:resourcepacks/cobblemonpokenav","openloader/C:\\Users\\paolo\\AppData\\Roaming\\PrismLauncher\\instances\\niponmon\\minecraft\\config\\openloader\\packs\\MelloMons.zip"]
-incompatibleResourcePacks:[]
+resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","vanillabackport:freshly_animated","mod/cobblemon:resourcepacks/regionbiasforms","mod/mega_showdown:resourcepacks/regionbiasmsd","file/RCT Trainers+ [1.6] v2.1.zip","mod/knowlogy:resourcepacks/1.0.0_minecraft","mod/knowlogy:resourcepacks/1.21.0_tricky_trials","mod/cobblemon_knowlogy:resourcepacks/cobblemon","mod/cobblemon_knowlogy:resourcepacks/cobblemon_1.7","mod/cobblemon_knowlogy:resourcepacks/cobblemonpokenav","openloader/C:\\Users\\paolo\\AppData\\Roaming\\PrismLauncher\\instances\\niponmon-client\\minecraft\\config\\openloader\\packs\\MelloMons.zip","openloader/C:\\Users\\paolo\\AppData\\Roaming\\PrismLauncher\\instances\\niponmon-client\\minecraft\\config\\openloader\\packs\\literally_just_celesteela.zip","openloader/C:\\Users\\paolo\\AppData\\Roaming\\PrismLauncher\\instances\\niponmon-client\\minecraft\\config\\openloader\\packs\\SwapBallsReborn 1.2.zip","file/ATM x MSD [v3.6.1].zip","mod/cobblemon_knowlogy:resourcepacks/pokepedia","coloredeggs","mod/cobblemon:resourcepacks/gyaradosjump","mod/cobblemon:resourcepacks/uniqueshinyforms","mod/mega_showdown:resourcepacks/gyaradosjumpingmega","mod/knowlogy:resourcepacks/tutorial"]
+incompatibleResourcePacks:["openloader/C:\\Users\\paolo\\AppData\\Roaming\\PrismLauncher\\instances\\niponmon-client\\minecraft\\config\\openloader\\packs\\literally_just_celesteela.zip"]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -58,7 +58,7 @@ chatLineSpacing:0.0
 textBackgroundOpacity:0.5
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:false
+advancedItemTooltips:true
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -75,10 +75,10 @@ tutorialStep:none
 mouseWheelSensitivity:1.0
 rawMouseInput:true
 glDebugVerbosity:1
-skipMultiplayerWarning:false
+skipMultiplayerWarning:true
 hideMatchedNames:true
-joinedFirstServer:false
-hideBundleTutorial:false
+joinedFirstServer:true
+hideBundleTutorial:true
 syncChunkWrites:true
 showAutosaveIndicator:true
 allowServerListing:true
@@ -87,10 +87,10 @@ panoramaScrollSpeed:1.0
 telemetryOptInExtra:false
 onboardAccessibility:false
 menuBackgroundBlurriness:5
-soundCategory_master:0.2814569536423841
+soundCategory_master:0.4420529801324503
 soundCategory_music:0.0
 soundCategory_record:1.0
-soundCategory_weather:1.0
+soundCategory_weather:0.0
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
